@@ -2,13 +2,6 @@
 .DS_Store
 Thumbs.db
 
-# Anciens fichiers existants non utiles
-*.pdf
-*.doc
-*.docx
-*.zip
-Latex/
-
 # IDE
 .vscode/
 .idea/
@@ -18,13 +11,24 @@ Latex/
 *.log
 npm-debug.log*
 
+# Documents (reports, archives)
+*.pdf
+*.doc
+*.docx
+*.zip
+
 # Frontend
 frontend/node_modules/
-frontend/.next/
 frontend/dist/
 
 # Backend
 backend/target/
+backend/data/
+backend/uploads/
+*.class
+
+# Local patches / scratch
+*.patch
 
 # Env
 .env
